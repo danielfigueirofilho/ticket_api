@@ -1,0 +1,13 @@
+{
+  "name": "ticket_api",
+  "version": "1.0.0",
+  "description": "API de gerenciamento de ticket de suporte",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js "
+  },
+  "keywords": [],
+  "author": "Daniel Figueiró Filho",
+  "license": "ISC",
+  "type": "module"
+}
