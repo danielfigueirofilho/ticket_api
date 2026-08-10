@@ -1,0 +1,58 @@
+{
+  "tickets": [
+    {
+      "id": "d524a293-989c-49c5-b762-f4c4d519e4bb",
+      "equipment": "Computador",
+      "description": "Computador não liga",
+      "user_name": "Daniel Figueiró",
+      "status": "open",
+      "created_at": "2026-08-10T21:35:03.828Z",
+      "updated_at": "2026-08-10T21:35:03.828Z"
+    },
+    {
+      "id": "9dfa565b-765f-4a5b-9e53-54d37e9c1b44",
+      "equipment": "Computador",
+      "description": "Computador não liga",
+      "user_name": "Daniel Figueiró",
+      "status": "open",
+      "created_at": "2026-08-10T21:35:04.303Z",
+      "updated_at": "2026-08-10T21:35:04.303Z"
+    },
+    {
+      "id": "cc8ab74f-3f68-4b2d-a0d6-5d60503aaecb",
+      "equipment": "Computador",
+      "description": "Computador não liga",
+      "user_name": "Daniel Figueiró",
+      "status": "open",
+      "created_at": "2026-08-10T21:35:04.588Z",
+      "updated_at": "2026-08-10T21:35:04.588Z"
+    },
+    {
+      "id": "7106bd98-efdd-4700-8eb5-8dcb6f1f5dee",
+      "equipment": "Computador",
+      "description": "Computador não liga",
+      "user_name": "Daniel Figueiró",
+      "status": "open",
+      "created_at": "2026-08-10T21:35:04.825Z",
+      "updated_at": "2026-08-10T21:35:04.825Z"
+    },
+    {
+      "id": "56d6ac38-ba69-41a3-9485-0c64d3ede820",
+      "equipment": "Computador",
+      "description": "Computador não liga",
+      "user_name": "Daniel Figueiró",
+      "status": "open",
+      "created_at": "2026-08-10T21:35:05.023Z",
+      "updated_at": "2026-08-10T21:35:05.023Z"
+    },
+    {
+      "id": "a9805ed1-3014-4ff5-b28a-b064f7ee9331",
+      "equipment": "Computador",
+      "description": "Computador não liga",
+      "user_name": "Daniel Figueiró",
+      "status": "open",
+      "created_at": "2026-08-10T21:35:05.208Z",
+      "updated_at": "2026-08-10T21:35:05.208Z"
+    }
+  ]
+}
